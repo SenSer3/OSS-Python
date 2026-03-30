@@ -1,0 +1,17 @@
+Open Source Manifesto — senser
+Generated on: 30 March 2026
+================================================
+
+I believe in open source because every day I rely on Python
+to do things I could not easily do alone. To me, freedom
+in software means alter — the ability to look inside a tool,
+understand it, and improve it without asking anyone's permission.
+
+One day I want to build tools and share it freely with the world.
+Not because I have to, but because that is what this community
+taught me: that the best tools grow when more hands shape them.
+
+Standing on the shoulders of giants — and reaching higher.
+
+                              — Arman Patel, 30 March 2026
+================================================
